@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>知识便利贴</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="input-section">
+<textarea id="noteInput" placeholder="此时此刻的灵感..."></textarea>
+<button class="save-btn" onclick="saveNote()">存入知识库</button>
+</div>
+
+<input type="text" id="search" placeholder="检索关键词" oninput="searchNotes()">
+
+<div id="notesContainer"></div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
